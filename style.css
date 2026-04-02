@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* text-align: center; */
+    
+}
+
+body {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+span{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+
+}
+
+.letter1 {
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 37px;
+}
+
+.letter2 {
+     color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 37px;
+}
+
+.subspan {
+    margin: 0px auto;
+    /* text-align: center; */
+    border: 3px solid #ffe49c;
+    width: 20%;
+    background-color: #ffe49c;
+    color: black;
+}
+img {
+    width: 150px;
+     
+}
+
+ 
+
+.subspan1 {
+    margin: -30px auto;
+     border: 3px solid #ffe49c;
+    width: 20%;
+    background-color: #ffe49c;
+    color: black;
+    font-weight: 600;
+    border: 1px solid gray;
+    /* margin-top: 70px; */
+}
+.subs :hover {
+    background-color: rgb(157, 219, 244);
+    color: rgb(137, 137, 180);
+}
+
+.text {
+    font-size: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 50px;
+}
+
+.subdivs {
+     display: inline-flex;
+     column-gap: 40px;
+     
+      
+     
+}
+
+.subdivs a {
+    text-decoration: none;
+}
+
+.subdivs button {
+    border: none;
+    background-color: white;
+    width: 150px;
+    
+}
+
+  
+ .eng {
+    position: relative; 
+    bottom: 330px;
+    left: 396px;
+    
+ }
+
+ .eng :hover{
+    background-color: whitesmoke;
+ }
+
+ .eng1 :hover{
+    background-color: whitesmoke;
+ }
+
+   
+ .eng2 :hover {
+    background-color: whitesmoke;
+ }
+
+ .eng3 :hover {
+    background-color: whitesmoke;
+ }
+
+.eng4 :hover {
+    background-color: whitesmoke;
+}
+
+.eng5 :hover {
+    background-color: whitesmoke;
+}
+
+.eng6 :hover {
+    background-color: whitesmoke;
+
+}
+
+.eng7 :hover {
+    background-color: whitesmoke;
+}
+
+.eng8 :hover {
+    background-color: whitesmoke;
+}
+
+.eng9 :hover {
+    background-color: whitesmoke;
+}
+   
+
+
+ .second {
+    position: relative; 
+    bottom: 330px;
+    right: 466px;
+    
+ }
+
+ .third {
+    position: relative; 
+    bottom: 280px;
+    left: 155px;
+
+    
+ }
+
+ .fourth {
+     position: relative; 
+    bottom: 280px;
+    left: 345px;
+ }
+
+ .fifth {
+    position: relative; 
+    bottom: 220px;
+    right: 226px;
+    
+ }
+
+.sixth {
+     position: relative; 
+    bottom: 220px;
+    left: -29px;
+}
+
+.seventh {
+     position: relative; 
+    bottom: 150px;
+    right: 594px;
+}
+
+.eight {
+      position: relative; 
+    bottom: 150px;
+    right: 998px;
+}
+
+.nineth {
+     position: relative; 
+    bottom: 80px;
+    right:924px;
+}
+
+.tenth {
+     position: relative; 
+    bottom: 80px;
+    right: 858px;
+}
+
+.container input {
+    width: 400px;
+    height: 37px;
+}
+
+.opt {
+     display: inline-flex;
+     position: relative;
+     right: 50px;
+     /* border: 1px solid white; */
+}
+
+ 
