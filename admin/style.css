@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.watermark {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgba(39, 90, 190, 0.7);
+    background: rgba(255, 255, 255, 0.9);
+    padding: 8px 16px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(39, 90, 190, 0.3);
+    z-index: 1000;
+    pointer-events: none;
+    letter-spacing: 1px;
+}
+
+.signup-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    border: 1px solid #e1e4e8;
+}
+
+.logo-header {
+    margin-bottom: 20px;
+}
+
+.logo-header span {
+    color: #000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 26px;
+}
+
+.logo-header .letter1, .logo-header .letter2 {
+    font-size: 34px;
+}
+
+.admin-badge {
+    margin-top: 5px;
+    display: inline-block;
+    padding: 3px 12px;
+    background-color: #ffe49c;
+    color: #333;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: 1px solid #e0c880;
+}
+
+.signup-container h2 {
+    font-size: 20px;
+    color: #202122;
+    margin-bottom: 25px;
+}
+
+.signup-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #4a4a4a;
+}
+
+.form-group label i {
+    margin-right: 5px;
+    color: #275abe;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #275abe;
+    box-shadow: 0 0 0 3px rgba(39, 90, 190, 0.15);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #275abe;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #1f4899;
+}
+
+.footer-text {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #54595d;
+}
+
+.footer-text a {
+    color: #275abe;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
